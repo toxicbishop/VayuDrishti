@@ -56,7 +56,7 @@ folium>=0.20.0
 streamlit-folium>=0.26.2
 
 # Config / utilities / quality
-pyyaml>=6.0.4
+pyyaml>=6.0.5
 pydantic>=2.14.4
 tqdm>=4.70.1
 loguru>=0.8.0
@@ -64,4 +64,4 @@ typer>=0.29.1              # CLI for pipeline scripts
 
 # Dev / test
 pytest>=9.2.0
-ruff>=0.17.6
+ruff>=0.17.7
